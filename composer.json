@@ -1,0 +1,15 @@
+{
+    "name": "user/meteo-app",
+    "description": "A simple weather application",
+    "type": "project",
+    "require-dev": {
+        "guzzlehttp/guzzle": "^7.11"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Carlos De Sousa"
+        }
+    ],
+    "require": {}
+}
